@@ -1,0 +1,11 @@
+label,text
+Phishing,"Dear user, your account has been suspended. Click https://malicious.example.com/verify to verify your account."
+Phishing,"Urgent: confirm your password at http://192.168.0.1/login now or lose access."
+Safe,"Hi team, please find attached the report for last quarter. Let me know if you have questions."
+Safe,"Reminder: our meeting is scheduled tomorrow at 10am. Join via https://meet.example.com/room"
+Phishing,"We detected unusual activity. Update your bank information: https://secure-bank.example.net/update"
+Safe,"Your order #12345 has shipped. Track at https://shipping.example.com/track/12345"
+Phishing,"Payment failed. Login here to update billing: http://login.example.com@evil.com/login"
+Safe,"Can you review the PR I submitted? The changes are small and focused on performance."
+Phishing,"Confirm your identity: Click https://tiny-url.example/confirm now to avoid suspension."
+Safe,"Newsletter: Top 10 security tips to keep your account safe."
